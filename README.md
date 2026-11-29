@@ -12,6 +12,7 @@ This repository contains code of my leetcode problem solved.
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0209-minimum-size-subarray-sum](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0283-move-zeroes) |
+| [0560-subarray-sum-equals-k](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -19,6 +20,7 @@ This repository contains code of my leetcode problem solved.
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0242-valid-anagram) |
+| [0560-subarray-sum-equals-k](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -127,6 +129,7 @@ This repository contains code of my leetcode problem solved.
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
