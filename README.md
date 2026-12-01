@@ -8,6 +8,7 @@ This repository contains code of my leetcode problem solved.
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0027-remove-element) |
+| [0049-group-anagrams](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0209-minimum-size-subarray-sum](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
@@ -16,6 +17,7 @@ This repository contains code of my leetcode problem solved.
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0142-linked-list-cycle-ii) |
@@ -104,10 +106,12 @@ This repository contains code of my leetcode problem solved.
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/VighneshSankpal/Leetcode-Submissions/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
 |  |
