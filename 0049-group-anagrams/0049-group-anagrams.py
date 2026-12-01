@@ -13,9 +13,8 @@ class Solution:
             else:
                 groups[ele_sorted] = [ele]
             
-        final_list = []
-        for key,val in groups.items():
-            final_list.append(val)
+        final_list = list(groups.values())
+        
 
         return sorted(final_list)
         
